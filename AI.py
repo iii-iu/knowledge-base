@@ -11,8 +11,7 @@ import zipfile
 from io import BytesIO
 import base64
 import requests
-from sentence_transformers import SentenceTransformer
-import numpy as np
+
 
 
 # ====================== 全局配置 - 页面样式 + 初始化 ======================
@@ -762,3 +761,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
